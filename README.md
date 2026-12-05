@@ -16,13 +16,10 @@ Open http://127.0.0.1:8000/
 
 ## Add your portrait
 
-Place your photo at:
+Place your original photo at:
 
-`portfolio/static/portfolio/images/profile.jpg`
+`portfolio/static/portfolio/images/profile.jpeg`
 
-Use your original photo; this starter project does not edit it.
+## Deployment
 
-## Before deploying
-
-Set a secure `SECRET_KEY`, set `DEBUG=False`, configure `ALLOWED_HOSTS`,
-and follow Render's current Django deployment instructions.
+This project is prepared for deployment on Render. Production environment variables must be configured before deployment.
